@@ -4,14 +4,14 @@ O StarDust é estruturado como um projeto monorepo, uma estratégia em que múlt
 
 As aplicações são os projetos finais e executáveis, como um site em Next.js, um app em React Native ou uma API em Node.js — ou seja, são as interfaces com as quais os usuários realmente interagem. Já os pacotes são bibliotecas reutilizáveis que dão suporte às aplicações, como coleções de componentes (ui-kit), regras de negócio (core), validações de dados (validation) ou configurações compartilhadas (typescript-config). Essa divisão promove uma arquitetura mais limpa, modular e escalável, facilitando a manutenção e evolução do projeto.
 
-## 📦 Pacotes
+## Pacotes
 
 - `core`, pacote destinado a concentrar toda a regra negócio do StarDust
 - `validation`, pacote responsável em conter os objetos de schema de validação e transformação de dados utilizando a biblioteca [Zod](https://zod.dev/).
 - `typescript-config`, pacote responsável em manter a configuração TypeScript que pode ser compartilhada entre as aplicações e pacotes.
 - `ui-kit`, pacote que armazena componentes React web reutilizáveis entre as aplicações web do StarDust.
 
-## 🚀 Aplicações
+## Aplicações
 
 - `web`, aplicação web principal do StarDust, onde os usuários interagem via navegador. Seu desenvolvimento se dá utilizando Next.js
 - `email`, aplicação para fazer a construção de templates de e-mail e fazer testes de envio desses templates utilizando a biblioteca React Email.
@@ -21,7 +21,7 @@ As aplicações são os projetos finais e executáveis, como um site em Next.js,
 > A aplicação `email` é um caso especial, ele serve exclusivamente para testes, por isso não possui processo de deploy, tampouco integra com os outros systemas
 
 
-## 🛰️ Serviços externos
+## Serviços externos
 
 Serviços externos são sistemas, APIs ou plataformas de terceiros com os quais alguma aplicação StarDust se comunica para realizar alguma funcionalidade que ela mesma não faz sozinha e que não está no repositório principal.
 
