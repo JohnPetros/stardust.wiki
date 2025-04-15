@@ -26,40 +26,40 @@ A camada `rest` é responsável por receber requisições web via protocolo HTTP
 
 - Protocol: chamado de `http`, que fornece acesso aos dados da requisição (headers, body, query, etc.) e métodos para retornar a resposta adequada (status code, JSON, etc.), ou ainda redirecionar o usuário para outra rota ou alterar cookies.
 
-📟 Camada de RPC (rpc)
+## 📟 Camada de RPC (rpc)
 A camada `rpc` é responsável por lidar com chamadas de funções que são executadas em um ambiente diferente daquele em que foram invocadas — geralmente o servidor. No contexto do Next.js, por exemplo, há funções que rodam no cliente e outras que rodam exclusivamente no servidor. Essas últimas se comportam como uma API RPC, onde o cliente chama diretamente uma função que é executada do outro lado (no server).
 
-Handler: chamado de `action`, é responsável por processar essa função remota. Assim como qualquer função comum, ela pode ou não receber parâmetros e pode ou não retornar algo.
+- Handler: chamado de `action`, é responsável por processar essa função remota. Assim como qualquer função comum, ela pode ou não receber parâmetros e pode ou não retornar algo.
 
-Protocol: chamado de `call`, fornece à `action` acesso ao contexto do servidor, incluindo leitura e escrita de cookies, obtenção de dados do usuário autenticado, redirecionamentos e outras interações típicas do lado server.
+- Protocol: chamado de `call`, fornece à `action` acesso ao contexto do servidor, incluindo leitura e escrita de cookies, obtenção de dados do usuário autenticado, redirecionamentos e outras interações típicas do lado server.
 
-🎞️ Camada de Fila (queue)
+## 🎞️ Camada de Fila (queue)
 A camada `queue` é responsável por todo o processamento assíncrono da aplicação, como execução de jobs em background, cron jobs, webhooks, filas de mensagens e fluxos automatizados (workflows).
 
-Handler: chamado de `job`, é quem processa as mensagens recebidas pela fila. Um `job` nem sempre precisa retornar algo, mas pode retornar dependendo da necessidade ou da ferramenta utilizada.
+- Handler: chamado de `job`, é quem processa as mensagens recebidas pela fila. Um `job` nem sempre precisa retornar algo, mas pode retornar dependendo da necessidade ou da ferramenta utilizada.
 
-Protocol: chamado de `amqp`, fornece acesso aos dados do `job` e métodos para controlar o fluxo de execução, como aplicar delay, retry, falha intencional, etc. Também pode publicar eventos de domínio, embora essa funcionalidade ainda esteja sendo avaliada para manter ou substituir.
+- Protocol: chamado de `amqp`, fornece acesso aos dados do `job` e métodos para controlar o fluxo de execução, como aplicar delay, retry, falha intencional, etc. Também pode publicar eventos de domínio, embora essa funcionalidade ainda esteja sendo avaliada para manter ou substituir.
 
-🖥️ Camada de Interface de Usuário (ui)
+## 🖥️ Camada de Interface de Usuário (ui)
 A camada ui é a responsável por fornecer a interface gráfica e a lógica de interação com o usuário, seja em uma página web ou em uma tela mobile. Ela é diferente das demais porque não possui handlers nem protocols, mas sim widgets — blocos reutilizáveis que combinam visual com lógica de interface.
 
-🧱 Widget
+### 🧱 Widget
 Um widget é composto por:
 
-View: a parte visual, normalmente um componente.
+- View: a parte visual, normalmente um componente.
 
-Lógica: uma função ou classe que controla o estado e comportamento da interface. Em projetos com React, convenciona-se usar um hook (useAlgo) para representar essa lógica.
+- Lógica: uma função ou classe que controla o estado e comportamento da interface. Em projetos com React, convenciona-se usar um hook (useAlgo) para representar essa lógica.
 
 Exemplo: o widget LoginPage seria composto por LoginPageView (interface) e useLoginPage (lógica).
 
 Esse padrão segue a arquitetura [MVVM (Model-View-ViewModel)](https://learn.microsoft.com/pt-br/dotnet/architecture/maui/mvvm), muito comum em apps modernos.
 
-💾 Camada de Banco de Dados (database)
+## 💾 Camada de Banco de Dados (database)
 A camada `database` cuida da persistência de dados. Ela não possui handlers, mas sim gateways, chamados aqui de repositories.
 
 Repository: é responsável por salvar, buscar e atualizar dados relacionados a uma única entidade ou objeto de valor, mantendo as operações de banco desacopladas do restante do sistema.
 
-🧩 Portas e Adaptadores
+# Portas e Adaptadores
 O StarDust segue os princípios da arquitetura hexagonal, o que significa que a lógica de negócio da aplicação (núcleo) está totalmente isolada dos detalhes de infraestrutura. O núcleo não sabe como os dados são armazenados, exibidos ou enviados — ele só sabe o que precisa ser feito.
 
 Por isso, toda comunicação entre camadas acontece por meio de interfaces (portas). Os adaptadores (implementações) são conectados a essas interfaces para permitir que o sistema funcione com diferentes tecnologias.
