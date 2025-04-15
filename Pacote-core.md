@@ -2,7 +2,7 @@
 
 O pacote `core` é o componente principal do StarDust, do qual todos os outros pacotes e aplicações dependem.
 
-# Domínio
+# 🌐 Domínio
 
 Em DDD (Domain-Driven Design), o domínio é o coração do sistema — é a área de conhecimento ou atividade que o software está tentando resolver. O StarDust segue esse mesmo princípio, representando as regras de negócio e comportamentos essenciais no núcleo do sistema.
 
