@@ -57,7 +57,7 @@ Job é o `handler` responsável em processar as mensagens recebidas pela fila. U
 
 Amqp é o `protocol` que fornece acesso aos dados do `job` e métodos para controlar o fluxo de execução, como aplicar delay, retry, falha intencional, etc. Também pode publicar eventos de domínio, embora essa funcionalidade ainda esteja sendo avaliada para manter ou substituir.
 
-## 🧰 Camada de provision (prov)
+## 🧰 Camada de Provision (prov)
 
 A camada de `prov` em prover recursos que dependem necessariamente de um serviço ou uma biblioteca externa para realizar uma funcionalidade específica sem necessariamente com o protocolo HTTP, como envio de e-mail, armazenar/recuperar arquivos estáticos em storage, processar pagamentos, lidar com arquivos PDF, CSV etc. Portanto, essa comada só possui gateways.
 
