@@ -23,7 +23,8 @@ O Workflow de CD para realizar o deploy automaticamente se econtra [aqui](https:
 - [Framer Motion](https://motion.dev/) - biblioteca de animações para React.
 - [Delégua](https://github.com/DesignLiquido/delegua) - linguagem de programação em português com interpretador de código já integrado.
 - [Supabase](https://supabase.com/) - plataforma que oferece serviços backend prontas.
-- [SWR](https://swr.vercel.app/) - biblioteca que facilita a recuperação e o cache de dados em aplicações React.[
+- [SWR](https://swr.vercel.app/) - biblioteca que facilita a recuperação e o cache de dados em aplicações React.
+- [Dndkit](https://dndkit.com/) - biblioteca que fornece funcionalidade de arrastar e soltar (drag-and-drop) para React.
 - [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) - biblioteca de testes focada em facilitar o teste de componentes React de forma que simula a interação real do usuário com a interface.
 
 ## Executando a aplicação
@@ -52,7 +53,7 @@ npm install
 npm run db:types
 ```
 
-**Execute a fila em modo desenvolvimento**
+**Execute a fila em modo de desenvolvimento** (Opcional)
 
 ```bash
 npm run queue
