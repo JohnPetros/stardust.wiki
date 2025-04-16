@@ -59,5 +59,5 @@ O Workflow de CD para realizar o deploy automaticamente se econtra [aqui](https:
          └─ contexts
 ```
 
-Onde há um emoji que não seja ⚙️ refere-se a uma camada descrita na página de [arquitetura globa](https://github.com/JohnPetros/stardust/wiki/Arquitetura-global). Se emoji é ⚙️ seguido pelo nome de um framework indica há implementação de algo dessa camada utilizando esse framework.
+Onde houver um emoji diferente de ⚙️, ele se refere a uma camada descrita na página de [arquitetura global](https://github.com/JohnPetros/stardust/wiki/Arquitetura-global). Se o emoji for ⚙️ seguido pelo nome de um framework, isso indica que há a implementação de algo dessa camada utilizando esse framework.
 
