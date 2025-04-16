@@ -27,6 +27,8 @@ O Workflow de CD para realizar o deploy automaticamente se encontra [aqui](https
 - [Dndkit](https://dndkit.com/) - biblioteca que fornece funcionalidade de arrastar e soltar (drag-and-drop) para React.
 - [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) - biblioteca de testes focada em facilitar o teste de componentes React de forma que simula a interação real do usuário com a interface.
 
+> Para mais detalhes acerca das dependências do projeto, como versões específicas, veja o arquivo [package.json](https://github.com/JohnPetros/stardust/blob/main/apps/web/package.json)
+
 ## Executando a aplicação
 
 **Clone o repositório**
