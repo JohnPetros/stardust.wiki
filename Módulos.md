@@ -56,7 +56,7 @@ No StarDust o uso de conquistas é uma estratégia que usa a atribuição de rec
 
 Ao desbloquear a conquista, o usuário recebe uma certa quantidade de moedas conforme o nível de dificuldade atribuída a ela. Além disso, cada conquista possui uma medalha única referente ao tipo de ação que o usuário teve que executar para desbloqueá-la.
 
-Além disso, esse módulo mantém o `streak` do usuário é uma palavra em inglês que pode ser traduzida como "sequência" ou "série". Em geral, ele se refere a uma série contínua de ações ou eventos consecutivos de maneira ininterrupta. Logo, no contexto da StarDust uma streak está relacionada à sequência de dias estudados, ou seja, à quantidade de dias em que o usuário completou alguma fase interruptamente. A streak serve como uma ferramenta útil para incentivar o usuário a manter um hábito de progredir no seu aprendizado um pouco a cada dia.
+Além disso, esse módulo mantém o `streak` do usuário é uma palavra, que em inglês pode ser traduzida como "sequência" ou "série". Em geral, ele se refere a uma série contínua de ações ou eventos consecutivos de maneira ininterrupta. Logo, no contexto do StarDust uma `streak` está relacionada à sequência de dias estudados, ou seja, à quantidade de dias em que o usuário completou alguma fase interruptamente. A `streak` serve como uma ferramenta útil para incentivar o usuário a manter um hábito de progredir no seu aprendizado um pouco a cada dia.
 
 ## Módulo de Desafio (`challenging`)
 
