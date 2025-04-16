@@ -143,4 +143,52 @@ Um Use Case segue o padrão:
 - Nome claro, como `CreateChallenge`, `SendConfirmationEmail`, `GenerateReport`, `ListRockets`, `GetAvatar`.
 - Um método principal, geralmente chamado `do()`. Todos os demais métodos do `use case` devem ser privados.
 - Um `use case` não deve receber ou retornar qualquer elemento de domínio diretamente, mas apenas `dtos`.
-- Todas as dependências do `use cases` devem ser constantes.
+- Todas as dependências do `use cases` devem ser constantes e interfaces.
+
+# 🥸 Falsificadores de objeto (Faker)
+
+São classes responsáveis por gerar objetos de domínio com dados fictícios. Seu principal objetivo é agilizar a criação de testes, seja para testes automatizados ou testes visuais, fornecendo rapidamente dados realistas, mas sem a necessidade de utilizar informações reais.
+
+Um faker segue o padrão:
+
+- Terminar com o sufixo `Faker`, como `CommentsFaker`, `UsersFaker`, `CategoriesFaker`.
+- Possuir apenas métodos estáticos
+- Possuir todos ou alguns desses métodos:
+`fake` -> Retorna o objeto de domínio.
+`fakeMany` -> Retorna uma lista de objetos do mesmo tipo do objeto de domínio.
+`fakeDto` -> Retorna o dto do objeto de domínio.
+`fakeManyDto` -> Retorna uma lista de dtos do objeto de domínio.
+
+# Desenvolvimento
+
+## Bibliotecas
+
+- [Faker.js](https://fakerjs.dev) - biblioteca usada para gerar dados falsos (fake data) de forma rápida.
+- [Dayjs](https://day.js.org/) - biblioteca para trabalhar com datas em JavaScript.
+- [UUID](https://www.npmjs.com/package/uuid) - biblioteca para gerar id's do tipo [uuid](https://en.wikipedia.org/wiki/Universally_unique_identifier).
+
+## Executando os testes
+
+**Clone o repositório**
+
+```bash
+git clone https://github.com/JohnPetros/stardust.git
+```
+
+**Navegue até a página do pacote core**
+
+```bash
+cd ./stardust/packages/core
+```
+
+**Instale as dependências**
+
+```bash
+npm install
+```
+
+**Execute os testes**
+
+```bash
+npm run tests
+```
