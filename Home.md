@@ -56,7 +56,7 @@ A nova fase de desenvolvimento começou pela criação da versão web do Stardus
 # Curiosidades
 - O backend do *Stardust* quase foi escrito em **PHP**, mas a ideia foi descartada em favor de tecnologias mais modernas e integradas ao ecossistema JavaScript.
 - Durante o **modo história**, há referências a pessoas reais que foram importantes de alguma forma para o desenvolvimento do projeto.
-- Os desafios de código são inspirados em questões da plataforma **Edabit**, semelhante ao LeetCode, que oferece exercícios de lógica e programação.
+- Os desafios de código são inspirados em questões da plataforma **[Edabit](https://edabit.com/)**, semelhante ao LeetCode, que oferece exercícios de lógica e programação.
 - A narrativa do modo história foi inicialmente pensada para ser inspirada no livro **O Guia do Mochileiro das Galáxias**.
 - Existe um **easter egg** na tela de escolha de estrelas: se o usuário ficar olhando para a tela por algum tempo, algo especial acontece — mas essa funcionalidade ainda **não foi implementada na versão web** da aplicação.
 -A arquitetura do StarDust Pós TCC foi inteiramente reescrito 3 vezes.
