@@ -2,7 +2,9 @@
 
 O pacote `core` é o componente principal do StarDust, do qual todos os outros pacotes e aplicações dependem.
 
-# 🌐 Domínio
+# Implementação
+
+## 🌐 Domínio
 
 Em DDD (Domain-Driven Design), o domínio é o coração do sistema — é a área de conhecimento ou atividade que o software está tentando resolver. O StarDust segue esse mesmo princípio, representando as regras de negócio e comportamentos essenciais no núcleo do sistema.
 
@@ -12,7 +14,7 @@ A implementação do domínio segue os princípios da modelagem do DDD tático (
 
 ---
 
-## Entidade (Entity)
+### Entidade (Entity)
 
 Classe que representa algo que pode ser identificado por um `id`, e cujas propriedades podem mudar ao longo do tempo.
 
@@ -28,7 +30,7 @@ Uma entidade deve seguir o padrão:
 
 ---
 
-## Estrutura (Structure ou struct)
+### Estrutura (Structure ou struct)
 
 É o value object descrito no DDD, um classe que representa algo imutável e identificado pelo conjunto de seus atributos (e não por um `id`).
 
@@ -45,7 +47,7 @@ Uma estrutura deve seguir o padrão:
 
 ---
 
-## Agregado (Aggregate)
+### Agregado (Aggregate)
 
 No DDD, um *Aggregate* é um conjunto de objetos do domínio (entidades e value objects) que formam uma unidade de consistência e integridade. No StarDust, um `aggregate` é uma classe que encapsula uma entidade que possui uma relação de agregação 1:1 com outra entidade.
 
@@ -61,7 +63,7 @@ Cada `aggregate` deve possuir um `dto` correspondente, no qual o atributo `entit
 
 ---
 
-## Evento (Event)
+### Evento (Event)
 
 Eventos de domínio são classes que representam mensagens indicando que algo importante aconteceu no domínio — algo que já ocorreu e que o negócio se importa. Todo evento carrega um `payload`, ou seja, um conjunto de dados primitivos que descrevem o que ocorreu e que pode ser relevante para outras partes do sistema.
 
@@ -75,7 +77,7 @@ Um `event` deve seguir o padrão:
 
 ---
 
-## Abstrato (Abstract)
+### Abstrato (Abstract)
 
 Classe base que deve ser estendida por elementos de domínio, com o objetivo de compartilhar comportamentos comuns, deixando a implementação de partes específicas para as subclasses.
 
@@ -83,7 +85,7 @@ Um `abstract` também pode ser usado para aplicar o padrão [Strategy](https://r
 
 ---
 
-## Erro (Error)
+### Erro (Error)
 
 Classe que representa um erro relacionado a uma regra específica de negócio, indicando que a execução não pode continuar.
 
@@ -98,7 +100,7 @@ Ela deve seguir o padrão:
 
 ---
 
-## Fábrica (Factory)
+### Fábrica (Factory)
 
 Uma fábrica é uma classe que encapsula a lógica de criação de objetos, especialmente quando essa lógica é complexa ou depende de outras entidades/serviços. Ela garante que entidades ou agregados sejam criados de forma consistente e válida, sem expor essa complexidade para outras partes do sistema.
 
@@ -107,13 +109,13 @@ Uma `factory` deve seguir o padrão:
 - Conter um único método público chamado `produce`, que cria e retorna o tipo esperado.
 - Ter o sufixo `Factory`, como `UserFactory`, `PlanetFactory`, `ChallengeFactory`.
 
-# 📑 Interfaces
+## 📑 Interfaces
 
 São os contratos que definem como um handler, gateway ou protocol deve se comportar através exclusivamente métodos. Uma interface pode se implementada por uma classe ou função. No caso da função ela deve retonar um objeto que atenda contenha os métodos estabelecidos pela interface em questão.
 
 A interface serve justamente para aplicar o princípio de inversão de indepedância para desacoplar aplicações, serviços e bibliotecas.
 
-# 📤 Respostas (Responses)
+## 📤 Respostas (Responses)
 
 São classes que estabelecem o formato de retorno de um método com o objetivo de padronizar as respostas em larga escala. Esse tipo de classe é inspirado no [Padrão Result](https://medium.com/@wgyxxbf/result-pattern-a01729f42f8c)
 
@@ -121,7 +123,7 @@ São classes que estabelecem o formato de retorno de um método com o objetivo d
 
 Além disso, um `response` pode conter outro `response`. Por exemplo, seguindo o exemplo acima, a propriedade `body` do `ApiResponse` pode ser do tipo `PaginationResponse`.
 
-# 🛍️ Objetos de transferência de dado (DTO's ou Data Transfer Object)
+## 🛍️ Objetos de transferência de dados (DTO's ou Data Transfer Object)
 
 são objetos simples usados para transportar dados entre camadas de um sistema ou entre sistemas diferentes, sem conter lógica de negócio. Geralmente eles são usados para criar `entities`, `vos` e `aggregates`
 
@@ -132,7 +134,7 @@ Um `dto` deve seguir padrão:
 - Não possuir nenhum método/comportamento
 
 
-# ✨ Casos de uso (Use cases)
+## ✨ Casos de uso (Use cases)
 
 São classes que representam as ações que o sistema executa do ponto de vista do negócio. Por exemplo, “Criar pedido”, “Enviar e-mail de boas-vindas”, “Atualizar perfil do usuário”, “Exportar relatório em PDF”. 
 
@@ -145,7 +147,7 @@ Um Use Case segue o padrão:
 - Um `use case` não deve receber ou retornar qualquer elemento de domínio diretamente, mas apenas `dtos`.
 - Todas as dependências do `use cases` devem ser constantes e interfaces.
 
-# 🥸 Falsificadores de objeto (Faker)
+## 🥸 Falsificadores de objetos de domínio (fakers)
 
 São classes responsáveis por gerar objetos de domínio com dados fictícios. Seu principal objetivo é agilizar a criação de testes, seja para testes automatizados ou testes visuais, fornecendo rapidamente dados realistas, mas sem a necessidade de utilizar informações reais.
 
@@ -154,10 +156,19 @@ Um faker segue o padrão:
 - Terminar com o sufixo `Faker`, como `CommentsFaker`, `UsersFaker`, `CategoriesFaker`.
 - Possuir apenas métodos estáticos
 - Possuir todos ou alguns desses métodos:
-`fake` -> Retorna o objeto de domínio.
+`fake` -> Retorna o objeto de domínio. Recebe como parâmetro um dto como base, se necessário.
 `fakeMany` -> Retorna uma lista de objetos do mesmo tipo do objeto de domínio.
-`fakeDto` -> Retorna o dto do objeto de domínio.
-`fakeManyDto` -> Retorna uma lista de dtos do objeto de domínio.
+`fakeDto` -> Retorna o dto do objeto de domínio. Recebe como parâmetro um dto como base, se necessário. 
+`fakeManyDto` -> Retorna uma lista de dtos do objeto de domínio. Recebe como parâmetro um dto como base, se necessário e quantidade de itens a serem falsificados.
+
+
+## 🤡 imitadores (mocks)
+
+Um mock é um objeto simulado que imita o comportamento de componentes reais em sistemas de software, especialmente em testes. Portanto, ele é utilizado para isolar a parte do sistema que está sendo testada, evitando a necessidade de interagir com dependências externas, como bancos de dados, APIs, ou outros serviços. No Pacote core os mocks implementam interfaces para substituirem as implementações reais em use cases e objetos de domínio.
+
+Um mock segue o padrão:
+- Terminar com o sufixo `Mock`, como `ProfileServiceMock`, `ShopServiceMock`, `AuthServiceMock`.
+- Se necessário persistência, apenas em memória.
 
 # Desenvolvimento
 
