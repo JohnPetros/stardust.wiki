@@ -8,7 +8,7 @@ Em DDD (Domain-Driven Design), o domínio é o coração do sistema — é a ár
 
 Dessa forma, o domínio (ou `domain`) é a camada principal do `core` do StarDust. Por isso, prezamos pela legibilidade, padronização e alta cobertura de testes nessa camada.
 
-A implementação do domínio segue os princípios da modelagem do DDD tático (com algumas adaptações), obedecendo às regras de *Object Calisthenics* e contendo exclusivamente classes que representam os objetos de domínio descritos a seguir.
+A implementação do domínio segue os princípios da modelagem do DDD tático (com algumas adaptações), obedecendo às regras de *[Object Calisthenics](https://developerhandbook.stakater.com/architecture/object-calisthenics.html)* e contendo exclusivamente classes que representam os objetos de domínio descritos a seguir.
 
 ---
 
