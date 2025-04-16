@@ -8,7 +8,7 @@ A hospedagem da aplicação web ocorre no [Google Cloud Plataform (GCP)](https:/
 
 ## Continuous delivery
 
-O Workflow de CD para realizar o deploy automaticamente se econtra [aqui](https://github.com/JohnPetros/stardust/blob/main/.github/workflows/web-app-cd.yaml).
+O Workflow de CD para realizar o deploy automaticamente se encontra [aqui](https://github.com/JohnPetros/stardust/blob/main/.github/workflows/web-app-cd.yaml).
 
 # Desenvolvimento
 
