@@ -13,10 +13,10 @@ As aplicações são os projetos finais e executáveis, como um site em Next.js,
 
 ## Aplicações
 
-- `web`, aplicação web principal do StarDust, onde os usuários interagem via navegador. Seu desenvolvimento se dá utilizando Next.js
-- `email`, aplicação para fazer a construção de templates de e-mail e fazer testes de envio desses templates utilizando a biblioteca React Email.
-- `mobile`, aplicação mobile principal do StarDust, onde os usuários interagem via aplicativo. Seu desenvolvimento se dá utilizando React Native e Expo
-- `admin`, aplicação web na qual é possível fazer o gerenciamento do conteúdo do StarDust e fazer análise de comportamento dos usuários. Seu desenvolvimento se dá utilizando Vike.js
+- `web`, aplicação web principal do StarDust, onde os usuários interagem via navegador. O principal framework utilizado é o [Next.js](https://nextjs.org/).
+- `email`, aplicação para fazer a construção de templates de e-mail e fazer testes de envio desses templates utilizando a biblioteca [React Email](https://react.email/).
+- `mobile`, aplicação mobile principal do StarDust, onde os usuários interagem via aplicativo. Seu desenvolvimento se dá utilizando [React Native](https://reactnative.dev/) e [Expo](https://expo.dev/).
+- `admin`, aplicação web na qual é possível fazer o gerenciamento do conteúdo do StarDust e fazer análise de comportamento dos usuários. O principal framework utilizando o [Vike.js](https://vike.dev/).
 
 > A aplicação `email` é um caso especial, ele serve exclusivamente para testes, por isso não possui processo de deploy, tampouco integra com os outros systemas
 
