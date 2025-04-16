@@ -23,6 +23,55 @@ O Workflow de CD para realizar o deploy automaticamente se econtra [aqui](https:
 - [Framer Motion](https://motion.dev/) - biblioteca de animações para React.
 - [Delégua](https://github.com/DesignLiquido/delegua) - linguagem de programação em português com interpretador de código já integrado.
 - [Supabase](https://supabase.com/) - plataforma que oferece serviços backend prontas.
+- [SWR](https://swr.vercel.app/) - biblioteca que facilita a recuperação e o cache de dados em aplicações React.[
+- [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) - biblioteca de testes focada em facilitar o teste de componentes React de forma que simula a interação real do usuário com a interface.
+
+## Executando a aplicação
+
+**Clone o repositório**
+
+```bash
+git clone https://github.com/JohnPetros/stardust.git
+```
+
+**Navegue até a página da aplicação web**
+
+```bash
+cd ./stardust/apps/web
+```
+
+**Instale as dependências**
+
+```bash
+npm install
+```
+
+**Gere a tipagem do supabase**
+
+```bash
+npm run db:types
+```
+
+**Execute a fila em modo desenvolvimento**
+
+```bash
+npm run queue
+```
+
+> Será aberto o painel de desenvolvimento do Inngest em http://localhost:8288
+
+**Execute a aplicação web em modo de desenvolvimento**
+
+```bash
+npm run dev
+```
+ > Muito provavelmente a aplicação estará rodando em http://localhost:3333
+
+## Executando os testes
+
+```bash
+npm run tests
+```
 
 ## Estruturação de pastas
 
