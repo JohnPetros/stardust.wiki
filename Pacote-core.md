@@ -238,7 +238,7 @@ Os arquivos de teste para `entities`, `structures` e `use-cases` são colocados 
    │  └─ ...
    └─ structures
       ├─ 🧪 tests
-      ├─ 🥸 faker
+      ├─ 🥸 fakers
       └─ ...
 ```
 
