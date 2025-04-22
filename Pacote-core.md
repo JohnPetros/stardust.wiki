@@ -223,3 +223,22 @@ npm run tests
    └─ factories
 ```
 A quantidade de tipos de pastas descritos acima vai depender do módulo, alguns podem ter mais outros menos.
+
+Os arquivos de teste para `entities`, `structures` e `use-cases` são colocados dentro uma pasta chamada `testes` dentro das suas respectivas pastas onde o código original a ser testado está. Assim como, os arquivos de implementações de `fakers` para `entities`e  `structures` são colocados dentro uma pasta chamada de `fakers` dentro das pastas `entities` e `structures`.
+
+```
+📦 
+├─ use-cases
+│  ├─ 🧪 tests
+│  └─ ...
+└─ domain
+   ├─ entities
+   │  ├─ 🧪 tests
+   │  ├─ 🥸 fakers
+   │  └─ ...
+   └─ structures
+      ├─ 🧪 tests
+      ├─ 🥸 faker
+      └─ ...
+```
+
