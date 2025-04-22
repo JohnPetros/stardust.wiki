@@ -206,8 +206,6 @@ npm run tests
 ## Estruturação de pastas
 
 ```
-```
-```
 📦 Pacote core
 ├─ <Nome do módulo>
 ├─ ✨ use-cases
