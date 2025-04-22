@@ -203,3 +203,25 @@ npm install
 ```bash
 npm run tests
 ```
+## Estruturação de pastas
+
+```
+```
+```
+📦 Pacote core
+├─ <Nome do módulo>
+├─ ✨ use-cases
+├─ 📑 interfaces
+📤 responses
+🪨 constants
+📖 libs
+├─ 🛍️ dtos
+└─ 🌐 domain
+   ├─ abstracts
+   ├─ entities
+   ├─ structures
+   ├─ events
+   ├─ errors
+   └─ factories
+```
+A quantidade de tipos de pastas descritos acima vai depender do módulo, alguns podem ter mais outros menos.
