@@ -49,12 +49,6 @@ cd ./stardust/apps/web
 npm install
 ```
 
-**Gere a tipagem do supabase**
-
-```bash
-npm run db:types
-```
-
 **Execute a fila em modo de desenvolvimento** (Opcional)
 
 ```bash
@@ -75,6 +69,9 @@ npm run dev
 ```bash
 npm run tests
 ```
+> [!NOTE]
+> Defina as variáveis de ambiente de desenvolvimento no arquivo .env.development
+> Para isso veja o arquivo [.env.example](https://github.com/JohnPetros/stardust/blob/main/apps/web/.env.example) para saber quais variáveis devem ser preenchidas
 
 ## Estruturação de pastas
 
