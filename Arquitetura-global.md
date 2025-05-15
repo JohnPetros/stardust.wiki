@@ -38,7 +38,7 @@ System Design é o processo de planejar e arquitetar a estrutura de um sistema d
 
 ## Ferramentas para desenvolvimento
 
-Ferramentas de desenvolvimento são recursos — como programas, bibliotecas ou serviços — que ajudam desenvolvedores a criar, testar, depurar, manter e melhorar softwares com mais eficiência. As ferramentas utilizados para ajudar no desenvolvimento das aplicações e pacotes do StarDust são:
+Ferramentas de desenvolvimento são recursos — como programas, bibliotecas ou serviços — que ajudam desenvolvedores a criar, testar, depurar, manter e melhorar softwares com mais eficiência. As ferramentas utilizadas para ajudar no desenvolvimento das aplicações e pacotes do StarDust são:
 
 - Editor de código: **[Visual Studio Code](https://code.visualstudio.com/)**
 - Executor de testes automatizados: **[Jest](https://jestjs.io/pt-BR/)**
