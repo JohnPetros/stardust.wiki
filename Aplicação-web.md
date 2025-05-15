@@ -4,7 +4,7 @@
 
 # Processo de deploy
 
-A hospedagem da aplicação web ocorre no [Google Cloud Plataform (GCP)](https://console.cloud.google.com/) utilizando o serviço [Cloud Run](https://cloud.google.com/run), por meio do qual o build do projeto Next.js é executado dentro de um container Docker.
+A hospedagem desta aplicação web é realizada no [Heroku](https://www.heroku.com/), uma plataforma de nuvem como serviço (PaaS) que simplifica significativamente o ciclo de vida de aplicações web, desde a construção e implantação até o gerenciamento e a escalabilidade. Especificamente, antes da criação do que o Heroku denomina Dyno – um contêiner Linux isolado e virtualizado onde a aplicação efetivamente roda –, o processo de build do projeto Next.js é executado dentro de um contêiner Docker. Essa imagem Docker, contendo o build otimizado, é previamente enviada ao [Container Registry da Heroku](https://devcenter.heroku.com/articles/container-registry-and-runtime) durante a etapa de deploy.
 
 ## Continuous delivery
 
@@ -15,8 +15,9 @@ O Workflow de CD para realizar o deploy automaticamente se encontra [aqui](https
 ## Tecnologias e bibliotecas
 
 - [Next.js](https://nextjs.org/) - framework full-stack para React para dar suporte à renderização do lado do servidor (SSR), geração de páginas estáticas (SSG), rotas automáticas baseadas na estrutura de arquivos e API Routes (endpoints utilizando padrão REST).
-- [Inngest](https://www.inngest.com/) - Plataforma de background jobs e workflows assíncronos para a execução de tarefas que rodam em segundo plano e jobs agendados e baseados em eventos
+- [Inngest](https://www.inngest.com/) - plataforma de background jobs e workflows assíncronos para a execução de tarefas que rodam em segundo plano e jobs agendados e baseados em eventos
 - [Next Safe Action](https://next-safe-action.dev/) - biblioteca para criar actions seguras do lado do servidor com suporte à Validação de input e tratamento automático de erros
+- [Zustand](https://zustand-demo.pmnd.rs/) - biblioteca para gerenciar estados de interface complexos.
 - [Zod](https://zod.dev/) -  biblioteca para validação de dados.
 - [TailwindCSS](https://tailwindcss.com/) - framework utilitário de CSS, que usa classes pré-definidas para estilização de HTML/JSX.
 - [Radix UI](https://www.radix-ui.com/) - biblioteca de componentes acessíveis e headless para React.
