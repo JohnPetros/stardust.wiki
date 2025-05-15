@@ -1,8 +1,8 @@
 # Introdução
 
-A arquitutura de uma aplicação StarDust segue os princípios da arquitetura limpa, que consiste em dividir a aplicação em camadas, de forma a proteger as regras negócio de serviços e ferramentas externas.
+A arquitetura de uma aplicação StarDust segue os princípios da arquitetura limpa, que consiste em dividir a aplicação em camadas, de forma a proteger as regras negócio de serviços e ferramentas externas.
 
-Uma vez que todas as regras de negócio do StarDust estão concentradas no pacote `core`, as aplicação servem como uma casca para que usuários e serviços possam interagir com essas regras, garantindo que elas sejam o coração do StarDust e que tudo ao redor seja facilmente substituível. Logo, todas as aplicações dependem do `core`, mas o contrário nunca pode acontecer.
+Uma vez que todas as regras de negócio do StarDust estão concentradas no pacote `core`, as aplicações servem como uma casca para que usuários e serviços possam interagir com essas regras, garantindo que elas sejam o coração do StarDust e que tudo ao redor seja facilmente substituível. Logo, todas as aplicações dependem do `core`, mas o contrário nunca pode acontecer.
 
 # Camadas
 
