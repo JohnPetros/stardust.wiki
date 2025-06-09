@@ -8,8 +8,6 @@ Dentro do universo de Stardust, é possível encontrar recursos típicos de jogo
 
 O projeto foi idealizado e desenvolvido como parte do Trabalho de Conclusão de Curso (TCC) do curso técnico em Desenvolvimento de Sistemas da [ETEC de São José dos Campos](https://www.etecsjcampos.com.br/). Mais do que uma exigência acadêmica, Stardust nasceu como uma oportunidade de colocar em prática os conhecimentos adquiridos ao longo do curso e, ao mesmo tempo, contribuir com uma ferramenta educativa que pode beneficiar outras pessoas em sua trajetória no mundo da programação.
 
-Sou grato à ETEC de São José dos Campos por ter proporcionado uma base sólida e um ambiente inspirador, que me instigou a ir além, buscar novas soluções e me tornar um desenvolvedor cada vez mais comprometido com a qualidade, a criatividade e a transformação por meio da tecnologia.
-
 # História de Desenvolvimento
 
 ## Pré-TCC
