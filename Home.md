@@ -46,7 +46,7 @@ No entanto, não foi possível encontrar bibliotecas que interpretassem Portugol
 
 Ao final do desenvolvimento, o APK do Stardust foi gerado e disponibilizado para professores e alunos no dia da apresentação do TCC, por meio de um site próprio.
 
-Pós-TCC
+## Pós-TCC
 Após a conclusão do TCC, o projeto ficou parado por alguns meses. Em seguida, foi tomada a decisão de reestruturar completamente o aplicativo, adotando o uso de TypeScript e melhores práticas de arquitetura de software, com o objetivo de torná-lo mais escalável, manutenível e resistente às atualizações constantes do ecossistema JavaScript — que frequentemente quebram compatibilidades em projetos mal estruturados.
 
 A nova fase de desenvolvimento começou pela criação da versão web do Stardust, visando ampliar o alcance da aplicação e facilitar o processo de testes por usuários. A nova versão mobile está prevista para ser desenvolvida e lançada no próximo ano.
