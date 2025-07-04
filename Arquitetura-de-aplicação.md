@@ -29,6 +29,10 @@ A camada `rest` é responsável por receber requisições web via protocolo HTTP
 
 É o `handler` que recebe e trata de requisições HTTP.
 
+### Service
+
+É o `gateway` capaz de realizar uma requisição http e que deve receber um `rest client` como dependência que efetivamente configurar os cabeçalhos necessários para cada tipo de requisição necessária.
+
 ### Http
 
 É o `protocol` que fornece acesso aos dados da requisição (headers, body, query, etc.) e métodos para retornar a resposta adequada (status code, JSON, etc.), ou ainda redirecionar o usuário para outra rota ou alterar cookies.
