@@ -122,6 +122,7 @@ npm run tests
 
 ### Estrutura de pastas de ui/
 
+```
 └─ ui/
    ├── styles/
    ├── <nome do módulo>/
@@ -132,3 +133,4 @@ npm run tests
    └── shadcn/
       ├── components/
       └── utils/
+```
