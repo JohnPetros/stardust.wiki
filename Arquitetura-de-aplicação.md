@@ -61,6 +61,22 @@ Job é o `handler` que processa uma mensagem ou execução assíncrona. Ele deve
 
 Amqp é o `protocol` usado pelo `job` para acessar o payload e controlar a execução assíncrona, incluindo operações como `run`, retry, delay e falha controlada. Mesmo com o uso do Inngest como infraestrutura atual, o contrato continua sendo tratado como uma abstração da camada.
 
+## 🤖 Camada de IA (ai)
+
+A camada `ai` é responsável por expor capacidades do domínio para agentes, workflows e integrações baseadas em ferramentas, especialmente no `server`, por meio de toolkits e tools compostas na borda. No estado atual do StarDust, essa camada está conectada ao runtime do Mastra e ao endpoint MCP autenticado, permitindo que clientes externos ou fluxos internos executem operações do sistema sem acoplar a regra de negócio à infraestrutura de IA.
+
+### Tool
+
+Tool é o `handler` da camada de IA. Seu papel é receber uma entrada estruturada, traduzir o contexto da integração e delegar a execução para `use cases`, entidades e interfaces do `core`, mantendo escopo pequeno e responsabilidade única.
+
+### Mcp
+
+Mcp é o `protocol` que fornece à `tool` acesso ao payload tipado da operação e ao contexto autenticado da sessão, como o `accountId`, sem vazar detalhes do transporte HTTP ou do runtime concreto utilizado pela infraestrutura.
+
+### Toolkit
+
+Toolkit é o componente de composição da camada de IA. Ele concentra schemas de entrada e saída, instancia dependências concretas na borda e registra o conjunto de tools disponíveis para um determinado fluxo ou domínio.
+
 ## 🧰 Camada de Provision (prov)
 
 A camada `prov` é responsável por prover recursos que dependem diretamente de serviços, APIs ou SDKs externos e que não se encaixam necessariamente como REST ou database, como storage, cache, telemetria, IA, envio de e-mail, processamento de arquivos e outras integrações de infraestrutura. Portanto, essa camada concentra `providers`, que funcionam como gateways especializados.
