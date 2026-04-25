@@ -44,7 +44,7 @@ Em termos gerais:
 
 A seguir segue o diagrama do system design atual do StarDust.
 
-![image](https://github.com/user-attachments/assets/3681c8a4-4d3d-4c9b-b0eb-7bbfeb69bcf0)
+<img width="1718" height="878" alt="image" src="https://github.com/user-attachments/assets/850b89b9-2f3c-4303-b4f5-4d577adae35f" />
 
 ## Ferramentas para desenvolvimento
 
